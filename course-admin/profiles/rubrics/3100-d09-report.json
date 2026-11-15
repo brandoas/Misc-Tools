@@ -1,0 +1,228 @@
+{
+  "assignment_id": 924470,
+  "rubric_id": 67055,
+  "title": "Deliverable 09 - Report",
+  "free_form_criterion_comments": false,
+  "criteria": [
+    {
+      "description": "Task 1 - Latency with Ping",
+      "long_description": "",
+      "points": 5,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Round trip times measured near and far, with why the Australian RTT differs from the WebServer's established.",
+          "points": 5
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 4
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 2 - Bandwidth with iPerf over the Internet",
+      "long_description": "",
+      "points": 10,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Bandwidth to a public iperf3 server measured from two Internet locations and compared.",
+          "points": 10
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 9
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 3 - Bandwidth with iPerf",
+      "long_description": "",
+      "points": 15,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Local bandwidth measured, then a real network's performance simulated.",
+          "points": 15
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 14
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 4 - Speedtest.net",
+      "long_description": "",
+      "points": 10,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Internet performance estimated, with why its download speed differs from the Hurricane Electric iperf3 result established.",
+          "points": 10
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 9
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 5 - Simple Performance Data with the HTTP Server",
+      "long_description": "",
+      "points": 10,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "The two connections compared, with why larger files matter to bandwidth testing.",
+          "points": 10
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 9
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 6 - Load Testing WordPress",
+      "long_description": "",
+      "points": 15,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "WordPress loaded with JMeter, with why throughput plateaus while response time keeps rising, and how IPv4 would have changed the path and results.",
+          "points": 15
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 14
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Task 7 - Testing the Tiers Separately",
+      "long_description": "",
+      "points": 15,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Web, application, and database tiers loaded one at a time, with which resource limits each established.",
+          "points": 15
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 14
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Thought Question 1 - Network or Server",
+      "long_description": "",
+      "points": 5,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "Whether a visitor's wait is set by the network or the WebServer, argued from results across every task, naming the measurement that shows it.",
+          "points": 5
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 4
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Thought Question 2 - netem and the Tiers",
+      "long_description": "",
+      "points": 5,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "How the netem delay and loss would change the JMeter results for the static page versus cpu.php, and why differently.",
+          "points": 5
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 4
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "description": "Report Standards",
+      "long_description": "",
+      "points": 10,
+      "ratings": [
+        {
+          "description": "Complete",
+          "long_description": "One Word document per the Lab Report Guidelines: labeled figures, terminal text as text, narrative connecting the evidence.",
+          "points": 10
+        },
+        {
+          "description": "Acceptable",
+          "long_description": "Partial - see comments.",
+          "points": 9
+        },
+        {
+          "description": "Missing",
+          "long_description": "Absent or not data backed.",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}

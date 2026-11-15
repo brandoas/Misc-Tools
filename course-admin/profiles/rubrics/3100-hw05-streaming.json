@@ -1,0 +1,18 @@
+{
+  "assignment_id": 924501,
+  "rubric_id": 67056,
+  "title": "Homework 5 - Streaming",
+  "points_possible": 40,
+  "due_at": "2026-11-23T04:59:00Z",
+  "criteria": [
+    {"description": "Task 1 - Connect OBS to the Class Server", "points": 5,
+     "complete": "OBS configured to publish to the class streaming server with the student's own stream key."},
+    {"description": "Task 2 - Build a Scene and Stream It", "points": 20,
+     "complete": "A scene of at least three sources published to the class server, with the RTMP connect, createStream and publish exchange captured and read: server and port, why the stream key is readable in the capture, and the onMetaData codecs identified."},
+    {"description": "Task 3 - A Dive Through the Web", "points": 10,
+     "complete": "Two media container families explained with purpose, origins, and standards-body or corporate lineage, plus an analog capture product identified."},
+    {"description": "Report Standards", "points": 5,
+     "complete": "One Word document, labeled figures, terminal text as text."}
+  ],
+  "ratings_pattern": {"complete": "full", "acceptable": "full-1, Partial - see comments.", "missing": "0, Absent or not data backed."}
+}
